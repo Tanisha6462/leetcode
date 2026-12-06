@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-10-15T11:20:35.079Z",
+  "updatedAt": "2026-12-06T09:17:53.415Z",
   "problems": [
     {
       "frontendId": "53",
@@ -44,6 +44,26 @@
           "path": "0148-sort-list/0148-sort-list.cpp",
           "sha": "dfa82ab35f54dbf78a2e9d8ec49efdab7d815cd7",
           "lastSyncedAt": "2026-10-15T11:20:35.079Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "0169-majority-element/",
+      "readmePath": "0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0169-majority-element.cpp",
+          "path": "0169-majority-element/0169-majority-element.cpp",
+          "sha": "07edda4abb7778165afee4e3686be552165233fb",
+          "lastSyncedAt": "2026-12-06T09:17:53.415Z"
         }
       ]
     }
