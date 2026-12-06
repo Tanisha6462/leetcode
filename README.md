@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 81 | 21 | 52 | 8 |
+| 82 | 22 | 52 | 8 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 5 days | 36 |
+| 1 days | 5 days | 37 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-17 | 2 |
 | 2026-09-20 | 1 |
 | 2026-09-21 | 1 |
 | 2026-09-25 | 5 |
@@ -29,12 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-10-15 | 6 |
 | 2026-10-18 | 4 |
 | 2026-10-19 | 4 |
+| 2026-12-06 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 35 | 43% |
+| Array | 36 | 44% |
 | Dynamic Programming | 23 | 28% |
 | String | 19 | 23% |
 | Hash Table | 16 | 20% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 35 |
+| [Array](Topics/array/) | 36 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 8 |
