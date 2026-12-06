@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 83 | 23 | 52 | 8 |
+| 84 | 24 | 52 | 8 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-10-15 | 6 |
 | 2026-10-18 | 4 |
 | 2026-10-19 | 4 |
-| 2026-12-06 | 2 |
+| 2026-12-06 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 37 | 45% |
-| Dynamic Programming | 23 | 28% |
+| Array | 38 | 45% |
+| Dynamic Programming | 23 | 27% |
 | String | 19 | 23% |
 | Hash Table | 16 | 19% |
-| Linked List | 13 | 16% |
-| Two Pointers | 13 | 16% |
+| Two Pointers | 14 | 17% |
+| Linked List | 13 | 15% |
 | Depth-First Search | 12 | 14% |
 | Breadth-First Search | 10 | 12% |
 | Binary Tree | 9 | 11% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 37 |
+| [Array](Topics/array/) | 38 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 8 |
@@ -103,7 +103,7 @@ Contains topicwise list of solved problems.
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tree](Topics/tree/) | 9 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 13 |
+| [Two Pointers](Topics/two-pointers/) | 14 |
 | [Union-Find](Topics/union-find/) | 4 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 2 |
 <!---LeetHub Summary End-->
