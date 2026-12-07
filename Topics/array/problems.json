@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T13:57:55.654Z",
+  "updatedAt": "2026-12-07T06:29:13.002Z",
   "problems": [
     {
       "frontendId": "1",
@@ -684,6 +684,26 @@
           "path": "1911-maximum-alternating-subsequence-sum/1911-maximum-alternating-subsequence-sum.cpp",
           "sha": "5e1ad1885e23695c6e1a4dfa9a65c44ccdb924a6",
           "lastSyncedAt": "2026-08-22T17:07:10.883Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2149",
+      "title": "Rearrange Array Elements by Sign",
+      "slug": "rearrange-array-elements-by-sign",
+      "problemName": "2149-rearrange-array-elements-by-sign",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+      "folderPath": "2149-rearrange-array-elements-by-sign/",
+      "readmePath": "2149-rearrange-array-elements-by-sign/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2149-rearrange-array-elements-by-sign.cpp",
+          "path": "2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.cpp",
+          "sha": "ce0b016a721ebb020f371ab220e830c8ddc8eef9",
+          "lastSyncedAt": "2026-12-07T06:29:13.002Z"
         }
       ]
     },
