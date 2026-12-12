@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-12T06:20:07.642Z",
+  "updatedAt": "2026-12-12T06:29:20.337Z",
   "problems": [
     {
       "frontendId": "98",
@@ -43,7 +43,7 @@
           "filename": "0100-same-tree.cpp",
           "path": "0100-same-tree/0100-same-tree.cpp",
           "sha": "e9e61fc653e1d526b99e105aae2ef8e4ebc3283a",
-          "lastSyncedAt": "2026-10-18T11:06:46.680Z"
+          "lastSyncedAt": "2026-12-12T06:29:20.337Z"
         }
       ]
     },
