@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 90 | 28 | 54 | 8 |
+| 91 | 28 | 54 | 9 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-06 | 5 |
 | 2026-12-07 | 1 |
 | 2026-12-10 | 1 |
-| 2026-12-12 | 2 |
+| 2026-12-12 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 42 | 47% |
-| Dynamic Programming | 23 | 26% |
+| Array | 42 | 46% |
+| Dynamic Programming | 24 | 26% |
 | String | 19 | 21% |
 | Hash Table | 18 | 20% |
-| Two Pointers | 15 | 17% |
-| Depth-First Search | 14 | 16% |
+| Depth-First Search | 15 | 16% |
+| Two Pointers | 15 | 16% |
 | Linked List | 13 | 14% |
-| Binary Tree | 11 | 12% |
+| Binary Tree | 12 | 13% |
+| Tree | 12 | 13% |
 | Sorting | 11 | 12% |
-| Tree | 11 | 12% |
 
 ## Topics
 
@@ -54,19 +54,19 @@ Contains topicwise list of solved problems.
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 10 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
-| [Binary Tree](Topics/binary-tree/) | 11 |
+| [Binary Tree](Topics/binary-tree/) | 12 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Borůvka's Algorithm](Topics/boruvkas-algorithm/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 11 |
 | [Combinatorics](Topics/combinatorics/) | 2 |
 | [Counting](Topics/counting/) | 2 |
-| [Depth-First Search](Topics/depth-first-search/) | 15 |
+| [Depth-First Search](Topics/depth-first-search/) | 16 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
-| [DP on Trees](Topics/dp-on-trees/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 23 |
+| [DP on Trees](Topics/dp-on-trees/) | 2 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 24 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Game Theory](Topics/game-theory/) | 2 |
@@ -104,7 +104,7 @@ Contains topicwise list of solved problems.
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 2 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
-| [Tree](Topics/tree/) | 11 |
+| [Tree](Topics/tree/) | 12 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 15 |
 | [Union-Find](Topics/union-find/) | 4 |
