@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 91 | 28 | 54 | 9 |
+| 92 | 29 | 54 | 9 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-06 | 5 |
 | 2026-12-07 | 1 |
 | 2026-12-10 | 1 |
-| 2026-12-12 | 3 |
+| 2026-12-12 | 4 |
 
 ## Top Tags
 
@@ -38,12 +38,12 @@ Contains topicwise list of solved problems.
 | Dynamic Programming | 24 | 26% |
 | String | 19 | 21% |
 | Hash Table | 18 | 20% |
-| Depth-First Search | 15 | 16% |
+| Depth-First Search | 16 | 17% |
 | Two Pointers | 15 | 16% |
+| Binary Tree | 13 | 14% |
 | Linked List | 13 | 14% |
-| Binary Tree | 12 | 13% |
-| Tree | 12 | 13% |
-| Sorting | 11 | 12% |
+| Tree | 13 | 14% |
+| Breadth-First Search | 11 | 12% |
 
 ## Topics
 
@@ -54,14 +54,14 @@ Contains topicwise list of solved problems.
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 10 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
-| [Binary Tree](Topics/binary-tree/) | 12 |
+| [Binary Tree](Topics/binary-tree/) | 13 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Borůvka's Algorithm](Topics/boruvkas-algorithm/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 11 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 12 |
 | [Combinatorics](Topics/combinatorics/) | 2 |
 | [Counting](Topics/counting/) | 2 |
-| [Depth-First Search](Topics/depth-first-search/) | 16 |
+| [Depth-First Search](Topics/depth-first-search/) | 17 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
@@ -104,7 +104,7 @@ Contains topicwise list of solved problems.
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 2 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
-| [Tree](Topics/tree/) | 12 |
+| [Tree](Topics/tree/) | 13 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 15 |
 | [Union-Find](Topics/union-find/) | 4 |
