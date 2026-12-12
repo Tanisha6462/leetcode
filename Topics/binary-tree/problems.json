@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-12T07:38:49.217Z",
+  "updatedAt": "2026-12-12T09:12:26.499Z",
   "problems": [
     {
       "frontendId": "98",
@@ -144,6 +144,26 @@
           "path": "0236-lowest-common-ancestor-of-a-binary-tree/0236-lowest-common-ancestor-of-a-binary-tree.cpp",
           "sha": "9b69c888c27e23b7d868b3d296faeaede2bba097",
           "lastSyncedAt": "2026-10-19T10:36:42.538Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "543",
+      "title": "Diameter of Binary Tree",
+      "slug": "diameter-of-binary-tree",
+      "problemName": "0543-diameter-of-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/diameter-of-binary-tree/",
+      "folderPath": "0543-diameter-of-binary-tree/",
+      "readmePath": "0543-diameter-of-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0543-diameter-of-binary-tree.cpp",
+          "path": "0543-diameter-of-binary-tree/0543-diameter-of-binary-tree.cpp",
+          "sha": "bc8e4bc6860646f561ddf0851be71f677920c4b9",
+          "lastSyncedAt": "2026-12-12T09:12:26.499Z"
         }
       ]
     },
