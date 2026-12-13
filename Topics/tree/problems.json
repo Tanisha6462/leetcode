@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-12T09:50:00.014Z",
+  "updatedAt": "2026-12-13T10:13:02.649Z",
   "problems": [
     {
       "frontendId": "98",
@@ -84,6 +84,26 @@
           "path": "0102-binary-tree-level-order-traversal/0102-binary-tree-level-order-traversal.cpp",
           "sha": "22857693de46311bb30ac59fe00c82d53a2ab400",
           "lastSyncedAt": "2026-10-19T09:41:43.852Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "103",
+      "title": "Binary Tree Zigzag Level Order Traversal",
+      "slug": "binary-tree-zigzag-level-order-traversal",
+      "problemName": "0103-binary-tree-zigzag-level-order-traversal",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+      "folderPath": "0103-binary-tree-zigzag-level-order-traversal/",
+      "readmePath": "0103-binary-tree-zigzag-level-order-traversal/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0103-binary-tree-zigzag-level-order-traversal.cpp",
+          "path": "0103-binary-tree-zigzag-level-order-traversal/0103-binary-tree-zigzag-level-order-traversal.cpp",
+          "sha": "b7a39463961dcc59bd0415a0ae3eb96c0702e13b",
+          "lastSyncedAt": "2026-12-13T10:13:02.649Z"
         }
       ]
     },
