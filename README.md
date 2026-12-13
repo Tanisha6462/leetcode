@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 92 | 29 | 54 | 9 |
+| 93 | 29 | 55 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 5 days | 40 |
+| 2 days | 5 days | 41 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-26 | 1 |
 | 2026-09-29 | 1 |
 | 2026-10-07 | 2 |
 | 2026-10-08 | 5 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-07 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-12 | 4 |
+| 2026-12-13 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 42 | 46% |
+| Array | 42 | 45% |
 | Dynamic Programming | 24 | 26% |
-| String | 19 | 21% |
-| Hash Table | 18 | 20% |
+| String | 19 | 20% |
+| Hash Table | 18 | 19% |
 | Depth-First Search | 16 | 17% |
 | Two Pointers | 15 | 16% |
-| Binary Tree | 13 | 14% |
+| Binary Tree | 14 | 15% |
+| Tree | 14 | 15% |
 | Linked List | 13 | 14% |
-| Tree | 13 | 14% |
-| Breadth-First Search | 11 | 12% |
+| Breadth-First Search | 12 | 13% |
 
 ## Topics
 
@@ -54,11 +54,11 @@ Contains topicwise list of solved problems.
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 10 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
-| [Binary Tree](Topics/binary-tree/) | 13 |
+| [Binary Tree](Topics/binary-tree/) | 14 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Borůvka's Algorithm](Topics/boruvkas-algorithm/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 12 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 13 |
 | [Combinatorics](Topics/combinatorics/) | 2 |
 | [Counting](Topics/counting/) | 2 |
 | [Depth-First Search](Topics/depth-first-search/) | 17 |
@@ -104,7 +104,7 @@ Contains topicwise list of solved problems.
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 2 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
-| [Tree](Topics/tree/) | 13 |
+| [Tree](Topics/tree/) | 14 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 15 |
 | [Union-Find](Topics/union-find/) | 4 |
